@@ -1,0 +1,17 @@
+{
+  "code": 20,
+  "name": "v20",
+  "notes": [
+    "Zona 1 jadi Candy, zona 5 jadi Duri Amazon",
+    "Zona 8: papan kayu berputar",
+    "Zona 10: Biggest Terano memukul dari sisi jalan",
+    "Musik latar dan efek suara baru"
+  ],
+  "force": false,
+  "needApk": true,
+  "apk": {
+    "code": 20,
+    "url": "https://raw.githubusercontent.com/ramzzwales-pixel/momoyo-update/main/Momoyo-mabar-v20.apk",
+    "sha256": "06a59af5cf5a536b47e16e885569fef66363549915932e8dbf8ab10981e5b371"
+  }
+}
