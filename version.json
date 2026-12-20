@@ -1,17 +1,16 @@
 {
-  "code": 20,
-  "name": "v20",
+  "code": 21,
+  "name": "v21",
   "notes": [
-    "Zona 1 jadi Candy, zona 5 jadi Duri Amazon",
-    "Zona 8: papan kayu berputar",
-    "Zona 10: Biggest Terano memukul dari sisi jalan",
-    "Musik latar dan efek suara baru"
+    "Harga karakter baru, Nico Paz jadi Palmer",
+    "Skill Kawarimi (Naruto) dan Susanoo (Madara)",
+    "Perbaikan koin dan item, perbaikan geser kamera"
   ],
   "force": false,
   "needApk": true,
   "apk": {
-    "code": 20,
-    "url": "https://raw.githubusercontent.com/ramzzwales-pixel/momoyo-update/main/v20.apk",
-    "sha256": "06a59af5cf5a536b47e16e885569fef66363549915932e8dbf8ab10981e5b371"
+    "code": 21,
+    "url": "https://raw.githubusercontent.com/ramzzwales-pixel/momoyo-update/main/Momoyo-mabar-v21.apk",
+    "sha256": "0d878527c37595c80611d76b29633d7b38119b32e5473d1d6d8cf315ec2f8b7d"
   }
 }
