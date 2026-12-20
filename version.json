@@ -1,16 +1,15 @@
 {
-  "code": 21,
-  "name": "v21",
+  "code": 22,
+  "name": "v22",
   "notes": [
-    "Harga karakter baru, Nico Paz jadi Palmer",
-    "Skill Kawarimi (Naruto) dan Susanoo (Madara)",
-    "Perbaikan koin dan item, perbaikan geser kamera"
+    "4 karakter baru: Granger, Izana, Taiju, Kairi",
+    "Tombol skill hilang saat jatah hari itu habis"
   ],
   "force": false,
   "needApk": true,
   "apk": {
-    "code": 21,
-    "url": "https://raw.githubusercontent.com/ramzzwales-pixel/momoyo-update/main/Momoyo-mabar-v21.apk",
-    "sha256": "0d878527c37595c80611d76b29633d7b38119b32e5473d1d6d8cf315ec2f8b7d"
+    "code": 22,
+    "url": "https://raw.githubusercontent.com/ramzzwales-pixel/momoyo-update/main/Momoyo-mabar-v22.apk",
+    "sha256": "48915d2385b1eef1f310432c9e6f7aba4a7ce5457b782ad24f73260ae27cd23b"
   }
 }
