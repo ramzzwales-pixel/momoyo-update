@@ -1,16 +1,14 @@
 {
-  "code": 23,
-  "name": "v23",
+  "code": 24,
+  "name": "v24",
   "notes": [
-    "Karakter baru: Senzu, Ryuguji Ken, Terano",
-    "Toko Karakter dengan pangkat baru",
-    "Perbaikan bug mabar dan animasi jalan"
+    "Pembaruan game"
   ],
   "force": true,
   "needApk": true,
   "apk": {
-    "code": 23,
-    "url": "https://raw.githubusercontent.com/ramzzwales-pixel/momoyo-update/main/v23.apk",
-    "sha256": "c1d6db81201d76b2de752773d27f5df5e6c3aaeb23868db8ce507ede01904023"
+    "code": 24,
+    "url": "https://raw.githubusercontent.com/ramzzwales-pixel/momoyo-update/main/v24.apk",
+    "sha256": "53c581915f5757e3b00380dcd3b7973a9b75c1bc80b271915199621b9bb46160"
   }
 }
