@@ -1,14 +1,14 @@
 {
-  "code": 24,
-  "name": "v24",
+  "code": 25,
+  "name": "v25",
   "notes": [
-    "Pembaruan game"
+    "Update Pain,Naruto,Ryuguji,Madara,Lagu"
   ],
   "force": true,
   "needApk": true,
   "apk": {
-    "code": 24,
-    "url": "https://raw.githubusercontent.com/ramzzwales-pixel/momoyo-update/main/v24.apk",
-    "sha256": "53c581915f5757e3b00380dcd3b7973a9b75c1bc80b271915199621b9bb46160"
+    "code": 25,
+    "url": "https://raw.githubusercontent.com/ramzzwales-pixel/momoyo-update/main/v25.apk",
+    "sha256": "2a15a3aa57583ce0527c65fbc7b26d664ebd16a83dcab12ad6d772ce1b9d95f7"
   }
 }
