@@ -1,14 +1,14 @@
 {
-  "code": 25,
-  "name": "v25",
+  "code": 27,
+  "name": "v27",
   "notes": [
-    "Update Pain,Naruto,Ryuguji,Madara,Lagu"
+    "perbaikan bug"
   ],
   "force": true,
   "needApk": true,
   "apk": {
-    "code": 25,
-    "url": "https://raw.githubusercontent.com/ramzzwales-pixel/momoyo-update/main/v25.apk",
-    "sha256": "2a15a3aa57583ce0527c65fbc7b26d664ebd16a83dcab12ad6d772ce1b9d95f7"
+    "code": 27,
+    "url": "https://raw.githubusercontent.com/ramzzwales-pixel/momoyo-update/main/v27.apk",
+    "sha256": "0cfb3c9fb54b2663b747f27c5e0445c456dc1a23cc5574c8cd7c145387040250"
   }
 }
