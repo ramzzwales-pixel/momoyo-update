@@ -1,14 +1,14 @@
 {
-  "code": 27,
-  "name": "v27",
+  "code": 30,
+  "name": "v30",
   "notes": [
-    "perbaikan bug"
+    "obito"
   ],
   "force": true,
   "needApk": true,
   "apk": {
-    "code": 27,
-    "url": "https://raw.githubusercontent.com/ramzzwales-pixel/momoyo-update/main/v27.apk",
-    "sha256": "0cfb3c9fb54b2663b747f27c5e0445c456dc1a23cc5574c8cd7c145387040250"
+    "code": 30,
+    "url": "https://raw.githubusercontent.com/ramzzwales-pixel/momoyo-update/main/v30.apk",
+    "sha256": "b88e1fc62f0f1cfd0e23147e321659c1285ed7cb5228d1dc8e22f7b8d14ae1f8"
   }
 }
