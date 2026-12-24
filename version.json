@@ -1,14 +1,14 @@
 {
-  "code": 30,
-  "name": "v30",
+  "code": 31,
+  "name": "v31",
   "notes": [
     "obito"
   ],
   "force": true,
   "needApk": true,
   "apk": {
-    "code": 30,
-    "url": "https://raw.githubusercontent.com/ramzzwales-pixel/momoyo-update/main/v30.apk",
-    "sha256": "b88e1fc62f0f1cfd0e23147e321659c1285ed7cb5228d1dc8e22f7b8d14ae1f8"
+    "code": 31,
+    "url": "https://raw.githubusercontent.com/ramzzwales-pixel/momoyo-update/main/v31.apk",
+    "sha256": "f6fdf4eb4d6c2ba6619c34af9496fdb199d9cf803858f7fc8e01c0cddc623424"
   }
 }
