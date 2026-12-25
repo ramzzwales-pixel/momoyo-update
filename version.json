@@ -1,14 +1,14 @@
 {
-  "code": 35,
-  "name": "v35",
+  "code": 36,
+  "name": "v36",
   "notes": [
-    "Obito,Naruto,Top Global,Rank,Chat,Profile,Tendou,Shinra Tensei"
+    "ANJAY ALOKK"
   ],
   "force": true,
   "needApk": true,
   "apk": {
-    "code": 35,
-    "url": "https://raw.githubusercontent.com/ramzzwales-pixel/momoyo-update/main/v35.apk",
-    "sha256": "1b3f7ad61b158bc5f4ad2c56af1010c758fe79ba19d90757ff3f287affd7b84a"
+    "code": 36,
+    "url": "https://raw.githubusercontent.com/ramzzwales-pixel/momoyo-update/main/v36.apk",
+    "sha256": "fb5b64884b7dd6179ba4effdb7c0ac97c3fe4e5feb9071817d0b17d563e09990"
   }
 }
